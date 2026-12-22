@@ -11,6 +11,9 @@
    • <title> — Seitentitel zum Thema (+ @larissawegener)
    • <meta name="description"> — kurzer Teaser zum Thema
    • og:title / og:description — gleicher Titel + Teaser (WhatsApp-Vorschau!)
+   • canonical + JSON-LD-URL — dein  /larissa/starter  eintragen
+   • JSON-LD (vor </body>): [SEITENTITEL], [TEASER], Larissa Wegener — nur WAHRE Daten
+   • robots-Meta: NUR bei Evergreen-Seiten von noindex → index ändern (sonst so lassen)
    • Hero-Headline + Subline (Akzentwort in <em>…</em> = Coral)
    • Top-3-Cards (Titel + Prompt-Text)
    • Dark-Grid: alle weiteren Prompts/Hacks
@@ -54,7 +57,15 @@
   <meta property="og:title" content="Das komplette SKILL.md-Handbuch — @larissawegener">
   <meta property="og:description" content="Bau deinen eigenen Claude Skill: SKILL.md-Vorlage, Installation für Mac &amp; Windows und die häufigsten Fehler — damit der richtige Skill anspringt.">
   <meta property="og:type" content="website">
+  <!-- Optional (empfohlen): geteiltes RealRise-Vorschaubild für die DM/WhatsApp-Kachel (1200×630, < 1 MB).
+       Einmal anlegen, überall gleich lassen — dann statt dieses Kommentars aktiv setzen:
+  <meta property="og:image" content="https://ki.realrise-agency.com/og-default.jpg"> -->
   <meta name="theme-color" content="#F5F5F7">
+  <!-- ===== SEO (neu v2.8) ===== -->
+  <link rel="canonical" href="https://ki.realrise-agency.com/larissa/starter">
+  <!-- Indexierung: STANDARD = noindex (kurzlebige Reel-Seite). NUR auf Evergreen-Dauerseiten
+       (Webinar/Hauptangebot) auf  index, follow  ändern. -->
+  <meta name="robots" content="noindex, follow">
 
   <!-- ===== Cookie-Consent + Meta Pixel (DSGVO) — Pixel feuert ERST nach Einwilligung ===== -->
   <script>
@@ -149,6 +160,14 @@
   .optin-label{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
   .optin-pill{background:rgba(217,119,87,.1);border:1px solid rgba(217,119,87,.25);border-radius:980px;padding:4px 12px;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--coral)}
   .optin-title{font-size:21px;font-weight:700;letter-spacing:-.02em;margin:10px 0 20px;line-height:1.25}
+  /* sekundaere Webinar-CTA (v3.1, dezent/outline) */
+  .hero-right{display:flex;flex-direction:column}
+  .webinar-cta{margin-top:14px;background:rgba(217,119,87,.055);border:1px solid rgba(217,119,87,.22);border-radius:16px;padding:18px 20px;text-align:center}
+  .wc-label{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);background:rgba(217,119,87,.1);border:1px solid rgba(217,119,87,.25);border-radius:980px;padding:4px 12px;margin-bottom:10px}
+  .wc-line{font-size:14px;color:var(--gray2);margin-bottom:14px;line-height:1.45}
+  .wc-line b{color:var(--ink);font-weight:600}
+  .wc-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px;background:transparent;color:var(--coral-deep);border:1.5px solid var(--coral);border-radius:980px;font-size:14.5px;font-weight:600;text-decoration:none}
+  .wc-btn:hover{background:rgba(217,119,87,.08)}
 
   /* section head */
   .head{max-width:760px;margin:0 auto 46px}
@@ -266,12 +285,54 @@
   p,li{text-wrap:pretty}
   .btn:active,.btn-p:active,.btn-s:active,.rr-submit:active,.cta-wa:active,.nav-cta:active{transform:scale(.97)}
   </style>
+<!--RR-V4-SKIN:START-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style id="rr-v4">
+/* Design v4 „Sendeplan“ (02.12.2026), gleicher Look wie / , /organic/live-kalender, /organic/landkarte, /organic/check.
+   Quelle: _konzepte/design-v4/skin-organic.html · eingesetzt per apply_skin_organic.py zwischen RR-V4-SKIN-Markern. */
+:root{
+  --sans:'Archivo',system-ui,-apple-system,sans-serif;--mono:'Archivo',system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif;
+  --bg:#D9DCE1;--card:#e6e8eb;--ink:#121417;--ink-2:#3b4047;--ink-3:#545a62;--gray:#545a62;--gray2:#4b5159;
+  --line:rgba(18,20,23,.12);--line-2:rgba(18,20,23,.18);
+  --coral:#c23d0b;--coral-deep:#a83204;--coral-tint:rgba(255,122,69,.1);
+  --espresso:#121417;--espresso-2:#1b1e22;--dark:#121417;--m:#FF7A45;
+  --r-s:4px;--r-m:6px;--r-l:6px;--radius:6px;
+  --sh-1:0 1px 0 rgba(18,20,23,.04);--sh-2:0 20px 40px -24px rgba(18,20,23,.4);--sh-3:0 40px 80px -40px rgba(18,20,23,.5);
+  --shadow:0 1px 0 rgba(18,20,23,.04);--shadow-lift:0 30px 60px -36px rgba(18,20,23,.45);
+}
+html,body{background:var(--bg)}
+body{font-family:var(--sans);color:var(--ink);letter-spacing:0;font-stretch:100%}
+::selection{background:var(--m);color:#121417}
+h1,h2{font-weight:800!important;font-stretch:62%;letter-spacing:-.005em!important;text-transform:uppercase;line-height:.92!important}
+h3{font-weight:700;font-stretch:80%;letter-spacing:-.003em}
+h1 em,h2 em,h1 i,h2 i,h1 .c,h2 .c{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-stretch:100%;color:var(--coral)}
+/* Hauptknöpfe: Molten, dunkle Schrift, 4 px wie überall */
+.btn,.btn-p,.nav-cta,.rr-submit,.cta-wa,.wa-btn,button[type=submit]{border-radius:4px!important;font-family:var(--sans)!important;font-weight:700!important;font-stretch:88%;letter-spacing:.01em!important;text-transform:none!important;box-shadow:none!important}
+.btn:not(.btn-s):not(.ghost):not(.line),.btn-p,.nav-cta,.rr-submit,button[type=submit]{background:var(--m)!important;color:#121417!important;border-color:var(--m)!important}
+.btn:not(.btn-s):not(.ghost):not(.line):hover,.btn-p:hover,.nav-cta:hover,.rr-submit:hover{background:#ff6a33!important}
+.btn .m,.btn span{color:inherit!important}
+/* dunkle Flächen bleiben dunkel, in Gunmetal */
+[class*="espresso"],.cta-inner,.dark,.dk{background-color:#121417}
+/* Akzent auf dunklen Flächen: Molten statt Rost (Kontrast 5,6:1 statt 3,5:1) */
+[class*="espresso"] em,[class*="espresso"] i,[class*="espresso"] .c,.cta-inner em,.cta-inner i,.dark em,.dark i,.dk em,.dk i{color:var(--m)!important}
+/* Formularfelder */
+input[type=text],input[type=email],input[type=tel],textarea,select{font-family:var(--sans)!important;border-radius:4px!important}
+input:focus,textarea:focus{border-color:var(--m)!important;box-shadow:0 0 0 4px rgba(255,122,69,.15)!important;outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--m)!important;outline-offset:3px}
+.logo b,.logo .c{color:var(--coral)}
+</style>
+<script>
+/* Sicherheitsnetz: Einblend-Elemente nie dauerhaft unsichtbar (Sprunglinks, langsame Geräte) */
+addEventListener('load',function(){setTimeout(function(){document.querySelectorAll('.rv,.rev').forEach(function(e){e.classList.add('in')})},1500)});
+</script>
+<!--RR-V4-SKIN:END-->
 </head>
 <body>
 
 <nav class="top">
   <div class="container">
-    <a href="#" class="logo"><span class="dot"></span> <span><b>Real</b> Rise</span> <span class="ph">· SKILL.md</span></a>
+    <a href="#" class="logo"><span class="dot"></span> <span>Real<b>Rise</b></span> <span class="ph">· SKILL.md</span></a>
     <div class="nav-links">
       <a href="#top3">Top 3</a>
       <a href="#alle">6 Schritte</a>
@@ -290,6 +351,8 @@
       <p class="hero-sub">Eine <b>komplette SKILL.md-Vorlage</b>, Installation für Mac &amp; Windows und die typischen Fehler — damit du deinen eigenen Claude Skill baust, richtig installierst und der <b>richtige Skill anspringt</b>.</p>
       <div class="date-tag">Live seit 26. November 2026</div>
     </div>
+    <!-- HERO RECHTE SPALTE: Library (primaer) + Webinar-CTA (sekundaer, v3.1) -->
+    <div class="hero-right">
     <!-- HERO OPT-IN (Card-Titel + data-source-Härtung beachten) -->
     <div class="optin">
       <div class="optin-head">
@@ -313,6 +376,13 @@
         <div class="rr-error" role="alert"></div>
         <div class="rr-success"><h4>Top, du bist dabei!</h4><p>Check deine Mails — dein Zugang ist unterwegs.</p></div>
       </form>
+    </div>
+    <!-- SEKUNDAERE WEBINAR-CTA (dezent/outline, v3.1) · Button → /larissa/livewebinar -->
+    <div class="webinar-cta">
+      <span class="wc-label">Live-Webinar · Mi 19:00</span>
+      <div class="wc-line">Lieber direkt live dabei? <b>Jeden Mittwoch 19:00 Uhr</b> — kostenlos, mit Q&amp;A.</div>
+      <a class="wc-btn" href="https://ki.realrise-agency.com/larissa/livewebinar">Kostenlosen Platz sichern →</a>
+    </div>
     </div>
   </div>
 </section>
@@ -554,40 +624,26 @@ Fehler 7: Wichtigstes ganz hinten.
 <section id="community" class="early">
   <div class="container">
     <div class="rev">
-      <span class="ey">Inner Circle · WhatsApp</span>
-      <h2 style="margin-top:16px">Sieh aus nächster Nähe, ob das <em>dein Weg zum Unternehmer</em> ist.</h2>
-      <p class="lead">In der Inner-Circle-Gruppe kommst du direkt an uns ran und siehst, was andere mit RealRise wirklich umsetzen. Stell deine Fragen, sieh echte Ergebnisse — und finde raus, ob wir dich vom Selbstständigen zum Unternehmer bringen, bevor du dich entscheidest.</p>
+      <span class="ey">Live · Jeden Mittwoch · 19:00 Uhr</span>
+      <h2 style="margin-top:16px">Willst du sehen, was Claude Code <em>wirklich</em> übernimmt?</h2>
+      <p class="lead">Jeden Mittwoch zeige ich dir live an echten Fällen, was solche Systeme in einem Business übernehmen — und wie du selbst einsteigst. Mit Q&amp;A, kein Slide-Deck.</p>
       <ul class="benefits">
-        <li>Direkter Draht zu uns — echte Fragen zu deinem Business, ehrlich beantwortet</li>
-        <li>Sieh, was andere mit Claude Code &amp; KI umsetzen — echte Ergebnisse statt Theorie</li>
-        <li>Finde raus, ob RealRise dein Weg ist — bevor du irgendetwas entscheidest</li>
-        <li>Als Erstes dabei bei Calls, Deep-Dives &amp; den nächsten Schritten mit uns</li>
+        <li>Echte Anwendungen, live gezeigt — du siehst jeden Schritt</li>
+        <li>Q&amp;A: stell mir alles zu Claude Code &amp; KI-Systemen</li>
+        <li>Kostenlos, ~60 Min — Zugangslink kommt sofort per Mail</li>
       </ul>
-      <div class="early-trust"><span>Kostenlos</span><span>·</span><span>Kein Spam</span><span>·</span><span>Jederzeit verlassen</span></div>
+      <div class="early-trust"><span>Kostenlos</span><span>·</span><span>Live mit Q&amp;A</span><span>·</span><span>Aufzeichnung für Angemeldete</span></div>
     </div>
-    <!-- COMMUNITY OPT-IN · data-source = DEIN Kürzel, NIE Seitenname (identisch zum Hero-Formular) -->
     <div class="optin rev">
       <div class="optin-head">
-        <span class="optin-label">Inner Circle · WhatsApp</span>
+        <span class="optin-label">Live-Webinar · Mi 19:00</span>
         <span class="optin-pill">Kostenlos</span>
       </div>
-      <div class="optin-title">Komm in den Inner Circle</div>
-      <!-- Custom Lead-Form → GHL Inbound Webhook · data-source = DEIN Kürzel, NIE Seitenname -->
-      <form class="rr-form" data-source="larissa" data-placement="early-access" data-phone="required" novalidate>
-        <div class="rr-field"><label>Vorname</label>
-          <input type="text" name="first_name" placeholder="Dein Vorname" autocomplete="given-name" required></div>
-        <div class="rr-field"><label>E-Mail</label>
-          <input type="email" name="email" placeholder="deine@email.de" autocomplete="email" required></div>
-        <div class="rr-field rr-phone" style="display:none"><label>Handynummer</label>
-          <input type="tel" name="phone" placeholder="+49 151 23456789" autocomplete="tel" inputmode="tel"></div>
-        <input type="text" name="website" class="rr-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="rr-consent"><input type="checkbox" name="consent" required>
-          <span>Ich bin einverstanden, von RealRise E-Mails zu erhalten. Jederzeit abmeldbar. <a href="https://realrise-agency.com/datenschutz" target="_blank" rel="noopener">Datenschutz</a>.</span></label>
-        <button type="submit" class="rr-submit">In den Inner Circle →</button>
-        <div class="rr-trust"><span>Kostenlos</span><span>Kein Spam</span><span>Jederzeit abmeldbar</span></div>
-        <div class="rr-error" role="alert"></div>
-        <div class="rr-success"><h4>Top, du bist dabei!</h4><p>Check deine Mails — dein Zugang ist unterwegs.</p></div>
-      </form>
+      <div class="optin-title">Sichere dir deinen Platz</div>
+      <p style="color:rgba(255,255,255,.6);font-size:14px;line-height:1.55;margin:10px 0 20px">Melde dich an — den Zugangslink bekommst du sofort per Mail.</p>
+      <a class="rr-submit" href="https://ki.realrise-agency.com/larissa/livewebinar" style="display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none">Kostenlosen Platz sichern →</a>
+      <div class="rr-trust" style="margin-top:14px"><span>Live</span><span>Mit Q&amp;A</span><span>Kostenlos</span></div>
+      <div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:rgba(255,255,255,.55)">Lieber in die Community? <a href="https://ki.realrise-agency.com/larissa/guides" style="color:#e7a98f;text-decoration:none;font-weight:600">Komm in den Inner Circle →</a></div>
     </div>
   </div>
 </section>
@@ -614,7 +670,7 @@ Fehler 7: Wichtigstes ganz hinten.
     });
   }
   (function(){
-    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:0,rootMargin:'0px 0px -6% 0px'});
     document.querySelectorAll('.rev').forEach(el=>io.observe(el));
   })();
 </script>
@@ -624,13 +680,14 @@ Fehler 7: Wichtigstes ganz hinten.
 (function(){
   const RR_WEBHOOK='https://services.leadconnectorhq.com/hooks/kzqtcVUjWkDlITNXDAUU/webhook-trigger/WbIflDi1OLz9gGFHjbWN'; /* GHL Inbound Webhook: RealRise Community Opt-in */
   const EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  function normPhone(v){var p=(v||'').replace(/[\s()\-\/.]/g,'');if(!p)return '';if(p.charAt(0)==='+')return p;if(p.slice(0,2)==='00')return '+'+p.slice(2);if(p.charAt(0)==='0')return '+49'+p.slice(1);return '+49'+p;} /* v3.2: Handynummer IMMER +49-normalisiert ans CRM (0176→+49176, 00→+, bestehendes + bleibt) */
   document.querySelectorAll('form.rr-form').forEach(function(form){
     var phoneMode=(form.dataset.phone||'off').toLowerCase();var phoneWrap=form.querySelector('.rr-phone');if(phoneWrap&&phoneMode!=='off')phoneWrap.style.display='';
     form.addEventListener('submit',async function(e){
       e.preventDefault();
       const err=form.querySelector('.rr-error'); const ok=form.querySelector('.rr-success'); const btn=form.querySelector('.rr-submit');
       const firstName=(form.first_name.value||'').trim(); const email=(form.email.value||'').trim(); const consent=form.consent.checked;
-      const phoneEl=form.querySelector('input[name="phone"]'); const phone=phoneEl?(phoneEl.value||'').trim():'';
+      const phoneEl=form.querySelector('input[name="phone"]'); const phone=normPhone(phoneEl?phoneEl.value:'');
       err.classList.remove('show');
       if(form.website.value)return; /* Honeypot → Bot, still verwerfen */
       if(firstName.length<2){err.textContent='Bitte gib deinen Vornamen ein.';err.classList.add('show');form.first_name.focus();return;}
@@ -658,5 +715,125 @@ Fehler 7: Wichtigstes ganz hinten.
 })();
 </script>
 <script>/* Reveal-Failsafe (Flagship-Polish v3.1): nichts bleibt dauerhaft unsichtbar */(function(){function all(){document.querySelectorAll('.rev:not(.in)').forEach(function(e){e.classList.add('in')})}setTimeout(function(){var vh=window.innerHeight||0;document.querySelectorAll('.rev:not(.in)').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<vh&&r.bottom>0)e.classList.add('in')})},1500);document.addEventListener('visibilitychange',function(){if(document.hidden)all()});if(!('IntersectionObserver' in window))all()})();</script>
+<!-- ===== JSON-LD Structured Data (neu v2.8 — NUR wahre Daten eintragen) ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"RealRise","url":"https://ki.realrise-agency.com","logo":"https://ki.realrise-agency.com/logo.png"},
+ {"@type":"WebPage","name":"Das komplette SKILL.md-Handbuch — @larissawegener","url":"https://ki.realrise-agency.com/larissa/starter","inLanguage":"de","description":"Bau deinen eigenen Claude Skill: SKILL.md-Vorlage, Installation für Mac & Windows und die häufigsten Fehler — damit der richtige Skill anspringt."},
+ {"@type":"Person","name":"Larissa Wegener","url":"https://instagram.com/larissawegener"}
+]}
+</script>
+<!-- ═══ RealRise V4 Stil (ab Masterprompt v3.4) — diese 2 Blöcke NIE entfernen oder ändern. Brandbook: ki.realrise-agency.com/brandbook ═══ -->
+<!--RR-V5-TYPO:START-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@300..700&family=Inter:wght@300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style id="rr-v5-typo">
+/* Design v5 „Typo“ (03.12.2026): Schrift, Größen, Abstände und Rundungen aus der Live-Kalender-Vorschau,
+   Farben bleiben v4 (Gunmetal #121417 · Fog #D9DCE1 · Molten #FF7A45, Molten ~10 %).
+   Quelle: _konzepte/design-v5-typo/skin-typo.html · eingesetzt per apply_skin_typo.py vor </body> (gewinnt gegen v4). */
+:root{
+  --v5:'Google Sans Flex','Inter',system-ui,-apple-system,sans-serif;
+  --sans:var(--v5);--mono:var(--v5);--a:var(--v5);--serif:'Instrument Serif',Georgia,serif;
+  --bg:#ffffff;--bk:#ffffff;--bk2:#f4f5f7;--bk3:#eceef1;--card:#eceef1;--pl:#eceef1;--paper:#ffffff;--f:#ffffff;
+  --ink:#121417;--ink-2:#3b4047;--ink-3:#626872;--line:rgba(18,20,23,.09);--line-2:rgba(18,20,23,.14);
+  --r-s:10px;--r-m:14px;--r-l:20px;--radius:14px;
+}
+html,body{background:#fff}
+body{font-family:var(--v5)!important;font-stretch:100%!important;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+body *:not(svg):not(path):not(i.s):not(.it):not(em){font-stretch:100%!important}
+body,p,li,span,a,label,input,textarea,select,button,td,th,small,b,strong,div{font-family:var(--v5)}
+
+/* Überschriften: groß, leicht, eng, normale Schreibung. Serif-Kursiv nur als Akzentwort. */
+h1,h2,h3,h4{font-family:var(--v5)!important;text-transform:none!important;font-weight:400!important;letter-spacing:-.04em!important;line-height:1.02!important}
+h1{font-size:clamp(42px,6vw,76px)!important}
+h2{font-size:clamp(32px,4.2vw,50px)!important}
+h3{font-size:clamp(20px,1.7vw,24px)!important;letter-spacing:-.025em!important;line-height:1.2!important}
+h4{font-size:18px!important;letter-spacing:-.015em!important;line-height:1.3!important}
+h1 em,h2 em,h3 em,h1 i,h2 i,h3 i,h1 .c,h2 .c,h1 .s,h2 .s,h1 .it,h2 .it,i.s,.it{font-family:var(--serif)!important;font-style:italic!important;font-weight:400!important;letter-spacing:-.02em!important;text-transform:none!important}
+/* Akzentwort-Farbe nach Masterprompt v3.6 (Hinweis Regina 09.12.): Basis-CSS erbt sonst --coral #C23D0B.
+   Hell: #EE6A33 · Fog-Bänder: #E05A22 · Dunkel: Molten hell #FF7A45 */
+h2 em,h2 i,h2 .c,h2 .s,h3 em,h3 .c{color:#ee6a33!important}
+.qualify h2 em,.qualify h2 i,.qualify h2 .c,.proc h2 em,.proc h2 i,.proc h2 .c,.fog h2 em,.fog h2 i,.fog h2 .c{color:#e05a22!important}
+.dark h2 em,.dark h2 i,.dark h2 .c,.dark h2 .s,.early h2 em,.early h2 i,.early h2 .c,.early h2 .s,.drench h2 em,.drench h2 i,.drench h2 .c,.proof h2 em,.proof h2 .c,.final-card h2 em,.final-card h2 i,footer h2 em,footer .c{color:#ff7a45!important}
+p,li{font-weight:400}
+b,strong{font-weight:600}
+
+/* Kleine Labels: ruhige Großbuchstaben, keine Mono */
+[class*="eyebrow"],[class*="kick"],[class*="label"],[class*="lab"],.nr,.tag,.pill{font-family:var(--v5)!important;letter-spacing:.04em}
+
+/* Knöpfe: Pille, Molten, dunkle Schrift */
+.btn,.btn-p,.nav-cta,.rr-submit,.cta-wa,.wa-btn,.sb-go,.lg-go,button[type=submit],a.cta,.cta-btn{border-radius:999px!important;font-family:var(--v5)!important;font-weight:500!important;letter-spacing:-.01em!important;text-transform:none!important}
+.btn-s,.ghost,.line,.sb-more,.sel3{border-radius:999px!important;font-family:var(--v5)!important;font-weight:500!important;text-transform:none!important}
+
+/* Karten und Flächen: weich gerundet, Haarlinie statt harter Kante */
+[class*="card"]:not([class*="card-"]),.feat,.tierbox,.lg-box,.cal-card,.step4,.blk4,.fmt,.tcard,details.uc,.plan>div,.box,.panel{border-radius:var(--r-l)!important}
+[class*="card"]:not([class*="card-"]),.feat,.cal-card{border-color:var(--line)!important}
+
+/* Formularfelder */
+input[type=text],input[type=email],input[type=tel],input[type=number],textarea,select{font-family:var(--v5)!important;border-radius:10px!important}
+input:focus,textarea:focus,select:focus{border-color:#FF7A45!important;box-shadow:0 0 0 4px rgba(255,122,69,.18)!important;outline:0}
+
+/* Zahlen ruhig und leicht */
+[class*="num"],[class*="stat"] b,.big,.kpi b{font-weight:300!important;letter-spacing:-.04em!important}
+
+/* Hero-Unterzeile direkt unter h1 (/call, /bewerbung, /15-min-slots): Serif-Kursiv-Akzent wie im Live-Kalender */
+.hero h1+h2{font-family:var(--serif)!important;font-style:italic!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.05!important;font-size:clamp(34px,4.6vw,58px)!important;margin-top:6px}
+
+/* Handy: nichts darf seitlich überlaufen (Deko-Lichter, lange Befehle) */
+html{overflow-x:clip}
+pre,code{max-width:100%}
+pre{white-space:pre-wrap;word-break:break-word;overflow-x:auto}
+.step,.step-head,.step-body,.wrap{min-width:0;max-width:100%}
+
+/* Kontrast: Cookie-Banner-Link (Molten auf Weiß nur 3:1) → dunkleres Molten, 5:1 */
+[id*="cookie"] a,[class*="cookie"] a,[id*="consent"] a{color:#c23d0b!important}
+
+/* Wortmarke wie im Brandbook (07.12.2026): REALRISE, RISE in Molten dunkel, kein grüner Punkt */
+.logo .dot{display:none!important}
+a.logo{text-transform:uppercase!important;letter-spacing:.08em!important;font-weight:700!important;font-size:15px!important;color:#121417!important}
+a.logo b{color:#c23d0b!important;font-weight:700!important}
+a.logo{gap:0!important}
+a.logo .ph{margin-left:12px}
+a.logo .ph{letter-spacing:.1em!important;font-weight:500!important;color:#626872!important;font-size:11px!important}
+
+/* Feines Punkte-Raster — sparsam: nur auf der ERSTEN dunklen Fläche der Seite (Dani 03.12.: „nicht überall“) */
+.rr-dots{background-image:radial-gradient(rgba(255,255,255,.1) 1px,transparent 1.2px)!important;background-size:24px 24px!important}
+</style>
+<script>(function(){var e=document.querySelector('.dk,.dark,.cta-inner,section[class*="espresso"],div[class*="espresso"]');if(e)e.classList.add('rr-dots')})();</script>
+<!--RR-V5-TYPO:END-->
+<!--RR-V4-LAYOUT:START-->
+<style id="rr-v4-layout">
+/* RealRise V4 Stil · Aufbau wie /organic/live-kalender (03.12.2026) — Vorlage „Optin“
+   (Reel-Seiten, /claudecode, /guides-Optin + Affiliate-Kopien). Hell bleibt hell, keine Punkte.
+   Quelle: _konzepte/design-v5-typo/layout-optin.html · eingesetzt per apply_layout.py */
+:root{--fogl:#eceef1;--m:#FF7A45}
+.container{max-width:1200px!important}
+nav,.top{background:rgba(255,255,255,.92)!important;border-bottom:1px solid rgba(18,20,23,.08)!important}
+.hero{background:#fff!important;padding:clamp(56px,7vw,104px) 0 clamp(72px,8vw,120px)!important}
+.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,27em)!important;column-gap:clamp(40px,6vw,96px)!important;align-items:start!important}
+.hero h1 em,.hero h1 i,.hero h1 .c,.hero h1 .s{color:#ee6a33!important} /* Textstufe Molten hell auf Weiß, WCAG AA groß 3,1:1 (07.12.) */
+/* Formular = weiße Karte mit Haarlinie wie die Kalender-Karten */
+.optin{background:#fff!important;border:1px solid rgba(18,20,23,.08)!important;border-radius:20px!important;padding:36px 36px 28px!important;box-shadow:0 30px 60px -40px rgba(18,20,23,.35)!important}
+.optin-title{font-weight:500!important;font-size:24px!important;letter-spacing:-.03em!important}
+.badge,.when-chip{box-shadow:none!important;border-color:rgba(18,20,23,.1)!important}
+.must{border-left-color:var(--m)!important}
+footer{background:#fff!important;border-top:1px solid rgba(18,20,23,.08)!important}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr!important}.optin{padding:28px 22px 22px!important}}
+/* Dunkle Flächen = reines Gunmetal, kein Orange-Schimmer (Brandbook 07.12.2026) */
+.dark,.early{background-color:#121417!important}
+.dark::before,.early::before{display:none!important}
+.dark:not(.rr-dots),.early:not(.rr-dots){background-image:none!important}
+/* Kontrast-Fix 07.12.2026: Link-Karte (ohne Formular) im dunklen Live-Band war weiß mit weißer Schrift → dunkle Karte.
+   Karten MIT Formular bleiben weiß (Masterprompt: weiße Card auf Gunmetal). */
+.early .optin:not(:has(form,.rr-form)){background:#1b1e22!important;border-color:rgba(255,255,255,.1)!important;box-shadow:none!important}
+.early .optin:not(:has(form,.rr-form)) .optin-title{color:#fff!important}
+.early .optin:not(:has(form,.rr-form)) .optin-pill{color:#ff7a45!important;background:rgba(255,122,69,.12)!important;border-color:rgba(255,122,69,.3)!important}
+.early .optin:not(:has(form,.rr-form)) .optin-label{color:rgba(255,255,255,.66)!important}
+.early .optin:not(:has(form,.rr-form)) .rr-trust,.early .optin:not(:has(form,.rr-form)) .rr-trust span{color:rgba(255,255,255,.66)!important}
+.early-trust{color:rgba(255,255,255,.62)!important}
+/* Eyebrows auf Gunmetal in Molten hell statt dunklem Molten (3,5:1 → 6,6:1) */
+.dark .ey,.early .ey{color:#ff7a45!important}
+</style>
+<!--RR-V4-LAYOUT:END-->
 </body>
 </html>
