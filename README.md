@@ -1,11 +1,12 @@
 # RealRise Affiliate Master-Prompt
 
 Hier liegt immer die **aktuellste Version** des RealRise Master-Prompts.
-Datei: [`Affiliate_Masterprompt_v2.7.md`](./Affiliate_Masterprompt_v2.7.md)
+Datei: [`Affiliate_Masterprompt_v3.8.md`](./Affiliate_Masterprompt_v3.8.md)
+Design: **RealRise V4 Stil** (Akzent Molten hell #FF7A45) — Brandbook: https://ki.realrise-agency.com/brandbook
 
 ## So nutzt du ihn
 
-1. Öffne `Affiliate_Masterprompt_v2.7.md` und kopiere den **kompletten Inhalt**.
+1. Öffne `Affiliate_Masterprompt_v3.8.md` und kopiere den **kompletten Inhalt**.
    (Oben rechts in der Datei-Ansicht auf **„Raw"** oder den Kopier-Button.)
 2. Ersetze die **3 Platzhalter** oben im Prompt:
    - `[NAME]` → dein Affiliate-Name in Kleinbuchstaben (z.B. `anna`)
