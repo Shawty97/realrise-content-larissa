@@ -1,6 +1,111 @@
-# REALRISE AFFILIATE MASTERPROMPT v2.7
+# REALRISE AFFILIATE MASTERPROMPT v3.8
 # ──────────────────────────────────────────────────────────
-# 🆕 NEU IN v2.7 (bitte ab jetzt diese Version nutzen):
+# 🆕 NEU IN v3.8 (bitte ab jetzt diese Version nutzen) — Akzentwort lesbar halten:
+#   • 🔡 Akzentwort (Instrument Serif kursiv) NIE in GROSSBUCHSTABEN schreiben. Kursive Serif in Versalien
+#     ist hart und schlecht lesbar. Normale Schreibung: „deine Arbeit.“ ✅ · „CLAUDE-LINKEDIN-SETUP“ ❌
+#     → besser: „Das komplette <em>LinkedIn-Setup</em> mit Claude für Anfänger.“
+#   • Akzent = 1–2 kurze Wörter, kein langer Bindestrich-Begriff über zwei Zeilen.
+#     Produkt-/Toolnamen in normaler Schreibung („Fable 5“, „Claude“), nicht „FABLE 5“.
+#   • Danke an Regina für den Hinweis.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.7 — Template-Fix:
+#   • 🛠️ Im _REFERENZ-TEMPLATE.html standen Akzentwörter in ZWISCHENÜBERSCHRIFTEN (h2/h3 em/i/.c) noch in
+#     #C23D0B (erbt --coral), auch im dunklen Band. Jetzt korrigiert im RR-V5-TYPO-Block:
+#       hell #EE6A33 · Fog-Bänder (.qualify/.proc/.fog) #E05A22 · dunkel (.dark/.early/.drench/.proof/Footer) #FF7A45.
+#   • Wer eine Seite aus dem alten Template gebaut hat: RR-V5-TYPO-Block aus dem neuen Template übernehmen
+#     (eigene Zusätze dafür können dann raus). Danke an Regina für den Hinweis.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.6 — Lesbarkeit (Kontrast nach WCAG AA):
+#   • 🔠 GROSSE AKZENTWÖRTER (Instrument Serif kursiv) auf HELL nicht in #FF7A45 (zu blass), sondern:
+#       auf Weiß #EE6A33 · auf Fog #ECEEF1 → #E05A22. Auf Dunkel bleibt Molten hell #FF7A45.
+#   • 🔡 Kleiner Orange-Text/Links/Kapitel-Nummern auf Hell: Molten dunkel #C23D0B. Eyebrows auf Dunkel: #FF7A45.
+#   • 🟩 WhatsApp-Knopf: auf #25D366 DUNKLE Schrift #121417 (weiß ist unlesbar) — oder Grün #15803D mit weißer Schrift.
+#   • 🃏 Karte im dunklen .early-Band OHNE Formular (nur Link-Knopf) = dunkle Karte #1B1E22, helle Schrift.
+#     Karte MIT Formular bleibt weiß. Nie weiße Schrift auf weißer Karte.
+#   • 🧱 Alles schon im _REFERENZ-TEMPLATE.html + Brandbook-PDF (neu gerendert 07.12.).
+#   ⚠️ BESTANDS-PAGES auf ki.realrise-agency.com sind bereits umgestellt.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.5 — Akzentfarbe weicher:
+#   • 🎨 AKZENT = MOLTEN HELL #FF7A45 (statt Molten #FF5A1F — war zu knallig). Gilt für Knöpfe,
+#     Akzentwörter, Kanten, Wortmarke. #FF5A1F NIRGENDS mehr verwenden. Knopf-Hover: #FF8F61.
+#     Kleiner Orange-Text/Links auf Hell bleiben Molten dunkel #C23D0B (Kontrast).
+#   • 🧱 Schon im _REFERENZ-TEMPLATE.html (V4-Blöcke) — einfach das aktuelle Template nehmen.
+#   ⚠️ BESTANDS-PAGES auf ki.realrise-agency.com sind bereits umgestellt.
+#   Brandbook v1.1: https://ki.realrise-agency.com/brandbook
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.4 — RealRise V4 Stil:
+#   • 🎨 NEUER LOOK „RealRise V4 Stil" — gilt ab sofort für ALLE Pages. Brandbook (bitte einmal lesen):
+#       https://ki.realrise-agency.com/brandbook   (PDF liegt bei Dani)
+#     Farben 60/30/10: Gunmetal Night #121417 · Fog Silver #D9DCE1 (hell #ECEEF1) · Molten hell #FF7A45 (Akzent, seit v3.5).
+#     Schrift: Google Sans Flex (Überschriften leicht, 400) + Instrument Serif KURSIV nur als Akzentwort.
+#     Knöpfe: Molten-Pille mit DUNKLER Schrift. Wortmarke: REALRISE (RISE in Molten), kein grüner Punkt.
+#   • 🧱 SCHON IM _REFERENZ-TEMPLATE.html GEBACKEN: 3 Stil-Blöcke (RR-V4-SKIN im <head>,
+#     RR-V5-TYPO + RR-V4-LAYOUT vor </body>). Diese Blöcke NIE löschen oder ändern — sie überschreiben
+#     das alte Coral/Apple-White-CSS darüber. Du tauschst weiterhin NUR Inhalte + data-source.
+#   • 🗣 Sprache unverändert: „zeigen" statt „live bauen", keine Umsatzversprechen, keine KI-Floskeln.
+#   ⚠️ BESTANDS-PAGES: Eure Seiten auf ki.realrise-agency.com hat Dani schon umgestellt. Eigene lokale
+#     Kopien NICHT von Hand umfärben, sondern neue Pages nur noch aus dem aktuellen Template ziehen.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.3 — Live-Webinar neu geframt:
+#   • 🎥 IM LIVE-WEBINAR WIRD NICHT MEHR LIVE GEBAUT. Wir zeigen an echten Fällen, was Claude Code
+#     in einem Business übernimmt — und wie man selbst einsteigt (mit Begleitung). Mit Q&A.
+#   • 📢 WEBINAR-BLOCK „Live · Jeden Mittwoch · 19:00 Uhr" (schon im _REFERENZ-TEMPLATE.html gebacken):
+#       Überschrift: „Willst du sehen, was Claude Code wirklich übernimmt?"
+#       Text:        „Jeden Mittwoch zeige ich dir live an echten Fällen, was solche Systeme in einem
+#                     Business übernehmen — und wie du selbst einsteigst. Mit Q&A, kein Slide-Deck."
+#       Punkt 1:     „Echte Anwendungen, live gezeigt — du siehst jeden Schritt"
+#   • 🗣 SPRACHREGEL rund ums Webinar (Pages, Reels, Captions, DMs): „zeigen" statt „bauen".
+#     NICHT mehr: „ich baue live", „Live-Build", „bring deine Aufgabe mit", „du baust den ersten Baustein mit".
+#   ⚠️ BESTANDS-PAGES: In euren bestehenden Pages im Webinar-Block genau diese 3 Zeilen ersetzen —
+#     alt: „Willst du sehen, wie man das live baut?" · „…wie du solche Systeme in Minuten selbst baust…"
+#     · „Live-Build vor deinen Augen — du siehst jeden Schritt".
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.2 — 2 Bugfixes (Regina gefunden):
+#   • 📞 TELEFON-NORMALISIERUNG JETZT WIRKLICH IM TEMPLATE (v3.0 hatte das NUR behauptet —
+#     der 27.07.-Commit änderte nur Masterprompt-Text + README, nicht _REFERENZ-TEMPLATE.html →
+#     die Nummer ging all die Zeit ROH ans CRM). Fix: `normPhone()` im Opt-in-Submit wandelt vor
+#     dem Senden um: 0176…→+49176…, 00…→+…, bestehendes +49/+43 bleibt, Leer-/Sonderzeichen raus.
+#   • 📱 REVEAL-OBSERVER `threshold:.12 → 0`: lange Sektionen (v.a. Mobil) blieben unsichtbar, weil
+#     sie nie 12 % Sichtbarkeit erreichten (ganze Aufgabenlisten weg). threshold:0 = sobald 1 px
+#     sichtbar, wird eingeblendet.
+#   ⚠️ BESTANDS-PAGES: Beide Fixes greifen nur in NEU generierten Pages. Live-Pages müssen neu aus
+#     diesem Template gezogen werden (threshold hat Regina bereits auf ihren Seiten gefixt).
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.1:
+#   • 📢 ZWEITE HERO-CTA (Live-Webinar, dezent — schon im _REFERENZ-TEMPLATE.html gebacken):
+#     Unter dem KI-Library-Opt-in-Formular im Hero sitzt jetzt eine SEKUNDÄRE Webinar-CTA
+#     (coral-getönte Box, Label „Live-Webinar · Mi 19:00", Outline-Button „Kostenlosen Platz
+#     sichern →" → /[DEIN-KÜRZEL]/livewebinar). Die Hero-rechte-Spalte ist dafür in
+#     <div class="hero-right"> gewrappt (Library primär/gefüllt bleibt, Webinar sekundär/outline).
+#     WARUM: zweiter Pfad direkt oben sichtbar (Regina-Feedback) — Lead-Capture bleibt primär das
+#     Library-Formular, das Webinar ist die klare Zweit-Option ohne die Library zu verwässern.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v3.0:
+#   • 📞 TELEFON-NORMALISIERUNG (Pflicht — schon im _REFERENZ-TEMPLATE.html gebacken):
+#     Das Opt-in-Formular wandelt jede eingegebene Handynummer VOR dem Senden ans CRM automatisch
+#     ins internationale +49-Format um (0176… → +49176…, 00… → +…, bestehendes +49/+43 bleibt).
+#     WARUM: sonst rät das CRM die Ländervorwahl falsch (z.B. Zypern +357) und Nummern werden
+#     unbrauchbar. Einfach das aktuelle Template kopieren — die Mechanik steckt schon drin.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v2.9:
+#   • 📢 WEBINAR-PRIMÄRE END-CTA: die untere Inner-Circle-Opt-in-Sektion (.early, id="community"/"early-access")
+#     wird durch EINE Webinar-CTA ersetzt — Button → /[DEIN-KÜRZEL]/livewebinar. Darunter kleine Sekundär-Zeile
+#     „Komm in den Inner Circle →", die auf /[DEIN-KÜRZEL]/guides (Survey → CRM) führt, NICHT direkt in die
+#     WhatsApp-Gruppe (sonst unerfasste Leute im CRM). Lead-Capture bleibt im Hero-Formular oben.
+#     Bereits im _REFERENZ-TEMPLATE.html gebacken. WARUM: alles zieht Richtung Mi-Webinar, keine zwei
+#     konkurrierenden End-CTAs (kein „doppelt gemoppelt").
+# ──────────────────────────────────────────────────────────
+# 🔁 In v2.8:
+#   • ⚡ SEO-/SPEED-STANDARD (schlank — Mechanik ist schon im _REFERENZ-TEMPLATE.html gebacken):
+#     – <link rel="canonical"> + <meta robots> + JSON-LD (Organization/WebPage/Person) im Template
+#     – Indexierung: STANDARD noindex,follow (kurzlebige Reel-Seiten); NUR Evergreen-Kernseiten
+#       (Webinar/Hauptangebot) auf index,follow umstellen
+#     – Neue kurze SEO-Checkliste (4 Kopf-Punkte): H1 = Reel-Verheißung (Message-Match) ·
+#       Bilder als WebP < 200 KB · echter <title> + description · alt-Texte
+#     – Ziel: Funnel-Pages schneller (Handy!), klarer, teilbarer — NICHT Google-Ranking
+#     Der mechanische Teil steckt schon im Template — einfach kopieren wie immer.
+# ──────────────────────────────────────────────────────────
+# 🔁 In v2.7:
 #   • ✨ FLAGSHIP-POLISH v3.1 (Pflicht auf jeder Page):
 #     – Weichere Schatten: neuer --shadow-Wert + --shadow-lift für Hover (siehe Design-Tokens)
 #     – text-wrap: balance (Headlines) / pretty (Fließtext) + :active-Scale auf allen Pill-Buttons
@@ -118,6 +223,19 @@ Konkret heißt das:
 - Wenn eine Angabe nicht verifizierbar ist → nicht behaupten. Keine Zahlen, Versprechen oder „Fakten" erfinden.
 
 Diese Regel hat Vorrang vor Vollständigkeit und Länge. Glaubwürdigkeit ist das wichtigste Asset jedes Affiliates.
+
+---
+
+## ⚡ SEO & SPEED (neu in v2.8 — schlank halten)
+
+**Nicht** „Google-Ranking" (dein Traffic kommt aus Reel → DM → Page, nicht aus der Suche). Ziel: **schneller · klarer · teilbarer** = mehr Anmeldungen. Das Mechanische (canonical, robots, JSON-LD) ist **schon im `_REFERENZ-TEMPLATE.html` gebacken** — du musst nur **4 Kopf-Sachen** richtig machen:
+
+1. 🎯 **Message-Match:** Die H1 greift die **Reel-Verheißung mit denselben Worten** auf. Sagt das Reel „KI-Cockpit in 20 Min", steht das auch oben auf der Page. → *größter Conversion-Hebel.*
+2. 🖼️ **Bilder (falls du welche einbaust):** immer **WebP/AVIF, < 200 KB**, mit `width`+`height`; alles unterhalb des ersten Screens `loading="lazy"` — das **Hero-Bild NICHT**. → *größter Speed-Hebel auf dem Handy.*
+3. 🏷️ **Echten `<title>` (50–60 Zeichen) + `<meta description>` (150–160 Zeichen)** zum Thema schreiben — nie den Dateinamen.
+4. 🔤 **`alt`-Texte** an inhaltliche Bilder (dekorative Bilder: `alt=""`).
+
+**Indexierung (schon im Template gesetzt):** STANDARD `noindex, follow` für kurzlebige Reel-Seiten. **NUR** bei **Evergreen-Kernseiten** (Webinar/Hauptangebot) im `<head>` auf `index, follow` umstellen.
 
 ---
 
@@ -241,7 +359,7 @@ Technisch validiert und Mobile-getestet. Variation = Bugs auf Mobile.
 
 ### A. Lead-Formular → GHL Inbound Webhook (im Hero UND in der Early-Access-Sektion)
 
-Eigenes Formular (KEIN iframe) → postet Name + E-Mail direkt an den GHL Opt-in-Webhook. Volle Design-Kontrolle, Claude-oranger Marken-Button, eigene Legal-Links, Consent + Honeypot (DSGVO + Spam). **Komplett 1:1 übernehmen.**
+Eigenes Formular (KEIN iframe) → postet Name + E-Mail direkt an den GHL Opt-in-Webhook. Volle Design-Kontrolle, Molten-Marken-Button (V4 Stil), eigene Legal-Links, Consent + Honeypot (DSGVO + Spam). **Komplett 1:1 übernehmen.** (Die Coral-Werte im CSS unten werden im Template von den V4-Blöcken überschrieben → Molten-Knopf mit dunkler Schrift. Nichts davon ändern.)
 
 **Pflicht:**
 - `data-source="[NAME]"` → steuert automatisch `aff:[NAME]` (dein Tracking-Tag)
@@ -375,46 +493,49 @@ HTML (direkt vor `</body>`, nur den `@handle` bei footer-brand auf [INSTAGRAM] s
 
 ---
 
-## 🎨 DESIGN SYSTEM — REALRISE FLAGSHIP (Apple-White)
+## 🎨 DESIGN SYSTEM — REALRISE V4 STIL (ab v3.4)
 
-> **Design-Referenz (1:1-Vorlage):** `02_Master_Prompt/_REFERENZ-TEMPLATE.html` + jede Live-Seite (z. B. `04_Daniel_Pages/loops.html`). CSS, Layout & Komponenten daraus 1:1 übernehmen — nur Content + `data-source="[DEIN-KÜRZEL]"` tauschen.
+> **Brandbook:** https://ki.realrise-agency.com/brandbook — Farben, Schrift, Aufbau, Bausteine, Bilder, Sprache.
+> **Design-Referenz (1:1-Vorlage):** `_REFERENZ-TEMPLATE.html` in diesem Repo + jede Live-Seite (z. B. `ki.realrise-agency.com/daniel/loops`, Referenz für Aufbau: `/organic/live-kalender`). Nur Content + `data-source="[DEIN-KÜRZEL]"` tauschen.
 >
-> ⚠️ Der frühere cream/Cormorant-„VIBECADEMY"-Look ist **abgelöst**. Alle RealRise-Seiten laufen jetzt im **Apple-White-Flagship-Look** (wie realrise-agency.com): ruhig, clean, System-Fonts.
+> ⚠️ Der Apple-White/Coral-Look (v2.4–v3.3) und der cream/Cormorant-Look sind **abgelöst**. Das CSS im Template-Kopf ist noch Coral — es wird von den **3 V4-Blöcken** überschrieben (`RR-V4-SKIN` im `<head>`, `RR-V5-TYPO` + `RR-V4-LAYOUT` vor `</body>`). **Diese Blöcke nie entfernen, nie verschieben, nie ändern.** Neue Farben/Schriften nie direkt ins Seiten-CSS schreiben.
 
-### CSS-Variablen (Flagship)
+### Tokens (V4 Stil)
 
 ```css
 :root{
-  --sans:-apple-system,'SF Pro Display','SF Pro Text','Inter',system-ui,sans-serif;
-  --mono:ui-monospace,'SF Mono','SFMono-Regular',Menlo,Consolas,monospace;
-  --bg:#F5F5F7; --card:#FFFFFF; --ink:#1D1D1F; --gray:#86868B; --gray2:#6E6E73;
-  --line:#E5E5E7; --coral:#d97757; --coral-deep:#a8542e; --green:#1A8A4A;
-  --dark:#161312;
-  --radius:20px; --shadow:0 1px 4px rgba(0,0,0,.03), 0 8px 26px rgba(0,0,0,.05);
-  --shadow-lift:0 6px 18px rgba(0,0,0,.06), 0 24px 52px rgba(0,0,0,.10);
-  --spring:cubic-bezier(.4,1.3,.5,1);
+  --gunmetal:#121417;   /* 60 % · Schrift, dunkle Bänder, Formular-Karten, Fußzeile */
+  --fog:#D9DCE1;        /* 30 % · auf Seiten meist hell: #ECEEF1 */
+  --molten:#FF7A45;     /* 10 % · Molten hell · Knöpfe (dunkle Schrift!), Akzentwort, Kante der wichtigsten Karte */
+  --molten-dark:#C23D0B;  /* kleiner Text/Links/Nummern auf Hell (Kontrast) */
+  --molten-text:#EE6A33;  /* große Akzentwörter auf Weiß (seit v3.6) */
+  --molten-text-fog:#E05A22; /* große Akzentwörter auf Fog #ECEEF1 (seit v3.6) */
+  --molten-hover:#FF8F61; /* Knopf-Hover */
+  --ink-2:#3B4047; --ink-3:#626872;
+  --sans:'Google Sans Flex','Inter',system-ui,sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;   /* NUR kursiv, NUR Akzentwort */
 }
 ```
 
-**KEINE** Google-Fonts, kein Cormorant, kein DM Sans/Mono → durchgängig System-SF (`var(--sans)`), Code in System-Mono (`var(--mono)`). Hintergrund flach `#F5F5F7` — **keine** radialen Blobs, **kein** Grid-Pattern, **keine** Scanline/Partikel/Hero-Stage-Animationen (der alte Premium-Deko-Kram entfällt — der ruhige Apple-Look IST der Premium-Look).
-
 ### Grundregeln
 
-- **Headlines:** BOLD System-Font (`font-weight:700`), tight `letter-spacing:-.03em`. KEIN Serif, kein Kursiv. Akzentwort als `<em>` in Coral: `h1 em{font-style:normal;color:var(--coral)}`.
-- **Akzentfarbe:** Coral `#d97757` (Hover `#a8542e`). WhatsApp-Grün `#25d366` nur für WA-Buttons.
-- **Buttons:** 980px-Pills. Primär `.btn-p` (Coral/weiß), Sekundär `.btn-s` (outline). `.rr-submit` = Coral-Pill, volle Breite.
-- **Eyebrow `.ey`:** Coral, uppercase, 12px/600, kurzer Coral-Strich davor (`::before`, 22px).
-- **Cards `.card`:** weiß, `--line`-Border, `--radius` (20px), `--shadow`, Hover `translateY(-4px)`. Raster `.g2` / `.g3`. Icon-/Nummern-Badge `.ic` (44px, `#F5F1EE`, Coral-Zahl).
-- **Dunkle Sektionen `.dark` / `.early`:** bg `#161312` + Coral-Radial-Glow (`::before`), weiße Headline mit Coral-`<em>`. Für „Alle N" (Karten `.dcard`) + Community/Early-Access.
-- **Code-Boxen `.code` / `.dcode`:** dunkel `#161312`, System-Mono, `white-space:pre-line`, Copy-Button oben rechts; mobil `@media(max-width:820px){.code,.dcode{font-size:11px;line-height:1.62}}`.
-- **Reveal:** `.rev` → Klasse `.in` per IntersectionObserver (opacity/translateY). Keine schweren Hero-Animationen mehr.
-- **Reveal-Failsafe (Pflicht, vor `</body>`):** Timer + visibilitychange blenden `.rev`-Elemente notfalls ein — ohne bleibt Content in Hintergrund-Tabs/In-App-Browsern unsichtbar. Snippet 1:1 aus dem Referenz-Template kopieren.
-- **Polish (Pflicht):** `h1,h2,h3{text-wrap:balance}` · `p,li{text-wrap:pretty}` · `:active{transform:scale(.97)}` auf allen Pill-Buttons · Fließtext auf dunklen Sektionen `rgba(255,255,255,.68)`.
-- **OG-Tags (Pflicht, im `<head>`):** `og:title` + `og:description` (= Titel/Teaser der Seite) + `og:type website` — steuert die Link-Vorschau in WhatsApp/Instagram-DMs.
+- **Hell bleibt hell:** Weiß als Grund, Fog `#ECEEF1` für gliedernde Bänder, weiße Karten (20 px Rundung, Haarlinie, weicher Schatten). Dunkel (Gunmetal) nur gezielt als Bühne.
+- **Punkte-Raster sparsam:** nur auf der ERSTEN dunklen Fläche der Seite (macht das Template automatisch). Kein Orange-Schimmer, keine Farbverläufe, keine Blobs.
+- **Headlines:** Google Sans Flex 400, `letter-spacing:-.04em`, normale Groß-/Kleinschreibung. Akzentwort als `<em>`/`<i>` → wird Instrument Serif Kursiv. Höchstens ein Akzentwort (max. zwei Wörter) pro Überschrift. **Akzentwort NIE in Großbuchstaben tippen** (auch nicht bei Produktnamen) und keine langen Bindestrich-Ketten — Serif-Kursiv in Versalien ist schlecht lesbar (seit v3.8).
+- **Aufbau:** Überschrift links groß, kurze Einleitung rechts (macht das Layout automatisch). Inhalt bis 1280 px breit. Die wichtigste Karte bekommt die Molten-Kante.
+- **Knöpfe:** Pille, Molten `#FF7A45`, **dunkle Schrift** (nie weiß auf Molten). Zweitknopf weiß mit Haarlinie (auf Dunkel: transparent, helle Kontur). Ein Molten-Knopf pro Blick.
+- **Kleiner Orange-Text auf Hell** (Links, Labels unter 24 px): Molten dunkel `#C23D0B`. Auf Dunkel: Molten hell `#FF7A45`. Das alte Molten `#FF5A1F` nicht mehr verwenden.
+- **Großes Akzentwort** (H1 UND Zwischenüberschriften, seit v3.6/v3.7): auf Weiß `#EE6A33`, auf Fog `#E05A22` — `#FF7A45` ist dort zu blass, `#C23D0B` nur für KLEINE Schrift. Auf Dunkel `#FF7A45`. Macht der RR-V5-TYPO-Block automatisch.
+- **Kontrast-Pflicht:** Fließtext mind. 4,5:1, große Schrift (ab 24 px) mind. 3:1. Grauer Kleintext auf Gunmetal nicht dunkler als `#8A9099`.
+- **Wortmarke:** REALRISE, Großbuchstaben, RISE in Molten. Im Fließtext immer „RealRise" (ein Wort).
+- **Bilder:** echte Fotos, keine Stockbilder. Porträts rechteckig und randlos (nie rund, nie mit Rahmen). Foto-Übergänge weich (Maske), nie harte Kante. WebP < 200 KB + Alt-Text.
+- **Code-Boxen `.code` / `.dcode`:** dunkel, Mono, `white-space:pre-line`, Copy-Button oben rechts — Funktion unverändert.
+- **Reveal + Failsafe, OG-Tags, text-wrap-Polish:** wie bisher Pflicht (alles im Template).
+- WhatsApp-Grün `#25d366` nur für WA-Knöpfe — mit **dunkler Schrift** `#121417` (oder Grün `#15803D` + weiße Schrift). Instagram-Verlauf nur für den IG-Knopf.
 
 ### Opt-in-Card `.optin` (Pflicht — im Hero UND Early-Access)
 
-Weiße Card (`--radius`, weicher Shadow): Label „Early Access" + Coral-Pill „Kostenlos" oben, Titel, dann die **rr-form** (Pflicht-Block A — Vorname, E-Mail, Handynummer, Consent, Coral-Pill-Submit, Trust-Zeile). In `.early` = dieselbe weiße Card auf dunklem `#161312`-Grund (starker Kontrast = „beitretens-wert").
+Weiße Card (20 px, Haarlinie, weicher Schatten): Label „Early Access" + Pille „Kostenlos" oben, Titel, dann die **rr-form** (Pflicht-Block A — Vorname, E-Mail, Handynummer, Consent, Molten-Pillen-Submit mit dunkler Schrift, Trust-Zeile). In `.early` = dieselbe weiße Card auf Gunmetal `#121417` (starker Kontrast = „beitretens-wert"). Ausnahme: Karte im `.early`-Band **ohne Formular** (nur Link-Knopf) → dunkle Karte `#1B1E22` mit heller Schrift; nie weiße Schrift auf weißer Card.
 
 ### Instagram-CTA-Card `.ig-cta` (letzter Slot in der Dark-Section — immer)
 
@@ -460,21 +581,27 @@ Reihenfolge-Baukasten wie in `loops.html`: **Hero (Bold-H1 + Opt-in-Card)** → 
 - [ ] Consent-Checkbox im Formular mit Datenschutz-Link?
 - [ ] Links zeigen auf `realrise-agency.com` (NICHT example.com / leer / eigene Domain)?
 
-**Design (Flagship — Apple-White):**
-- [ ] Hintergrund flach `#F5F5F7` — KEINE radialen Blobs, KEIN Grid-Pattern, KEINE Scanline/Partikel/Hero-Stage-Animationen?
-- [ ] Fonts durchgängig System-SF (`var(--sans)`), Code in System-Mono — KEIN Cormorant/DM, keine Google-Fonts? Headlines BOLD (kein Serif), Akzentwort als Coral-`<em>`?
-- [ ] Buttons als 980px-Pills (`.btn-p` Coral / `.rr-submit` Coral-Pill)?
-- [ ] Eyebrows `.ey`: Coral, uppercase, kurzer Coral-Strich davor (kein Mono, kein Gold)?
-- [ ] Cards `.card`: weiß, `--line`-Border, `--radius` (20px), weicher `--shadow`, Hover-lift? Nummern-Badge `.ic` (44×44, `#F5F1EE`, Coral-Zahl)?
-- [ ] Dunkle Sektionen `.dark`/`.early`: `#161312` + Coral-Radial-Glow, weiße Headline + Coral-`<em>`?
-- [ ] Code-Boxen `.code`/`.dcode`: dunkel `#161312`, System-Mono, `white-space:pre-line`, `position:relative`, Copy-Button, mobil 11px (`@media max-width:820px`)?
-- [ ] Instagram-CTA-Card (`.ig-cta`, [INSTAGRAM]) als letzter Slot in der Dark-Section?
-- [ ] Community/Inner-Circle-Sektion (`.early`): Benefits-Liste (Coral ✓) + Trust-Reihe (nie nur 1 Satz)?
-- [ ] Coral `#d97757` als EINZIGE Akzentfarbe — kein Gold/Warm/Lila/Blau? (Grün nur: `#25d366` WhatsApp-Button · `#1A8A4A` Trust-Häkchen)
-- [ ] Scroll-Reveal (`.rev` → `.in`) vorhanden?
-- [ ] Reveal-Failsafe-Script vor `</body>`?
+**Design (RealRise V4 Stil — Brandbook ki.realrise-agency.com/brandbook):**
+- [ ] Die 3 V4-Blöcke aus dem Template unverändert drin? (`RR-V4-SKIN` im `<head>`, `RR-V5-TYPO` + `RR-V4-LAYOUT` vor `</body>`)
+- [ ] KEINE eigenen Farben/Schriften ins Seiten-CSS geschrieben (kein Coral `#d97757`, kein Gold/Lila/Blau, kein Cormorant)?
+- [ ] Helle Flächen hell (Weiß/Fog), Gunmetal nur als Bühne, kein Orange-Schimmer?
+- [ ] Pro Überschrift höchstens EIN Akzentwort in `<em>` (wird Serif-Kursiv)?
+- [ ] Akzentwort in normaler Schreibung, NICHT in GROSSBUCHSTABEN, max. 2 kurze Wörter?
+- [ ] Knöpfe: Molten-Pille mit dunkler Schrift, nur ein Molten-Knopf pro Blick?
+- [ ] Wortmarke REALRISE (Template-Logo unverändert), im Text „RealRise"?
+- [ ] Fotos echt, rechteckig, randlos, weiche Übergänge — keine Stockbilder?
+- [ ] Code-Boxen mit Copy-Button, Instagram-CTA-Card (`.ig-cta`) als letzter Slot der Dark-Section?
+- [ ] Community/Inner-Circle-Sektion (`.early`): Benefits-Liste + Trust-Reihe (nie nur 1 Satz)?
+- [ ] Scroll-Reveal (`.rev` → `.in`) + Reveal-Failsafe-Script vor `</body>`?
 - [ ] og:title / og:description im `<head>`?
-- [ ] text-wrap-Polish + `:active`-States drin?
+- [ ] Am Handy (375 px) geprüft: nichts läuft seitlich über?
+
+**SEO & Speed (neu in v2.8):**
+- [ ] H1 = Reel-Verheißung mit denselben Worten (Message-Match)?
+- [ ] `<title>` konkret zum Thema (nicht Dateiname) + `<meta description>` gesetzt?
+- [ ] canonical + robots-Meta im `<head>` (robots: `noindex` = Reel-Seite · `index` = Evergreen)?
+- [ ] JSON-LD-Block vor `</body>` mit echten Daten ([SEITENTITEL], [DEIN NAME])?
+- [ ] Falls Bilder verwendet: WebP/AVIF, < 200 KB, `width`+`height`, `alt`-Text, Hero nicht lazy?
 
 **Deploy:**
 - [ ] Dateiname nur Kleinbuchstaben + Bindestriche, keine Umlaute/Leerzeichen?
@@ -501,7 +628,7 @@ Reihenfolge-Baukasten wie in `loops.html`: **Hero (Bold-H1 + Opt-in-Card)** → 
 | **Anleitung / Setup („in X Schritten")** | Nummerierte Steps groß + Code-Boxen pro Schritt |
 | **Tool/Feature-Vorstellung** | Fakten-Cards (3×) + „so nutzt du es"-Steps + Beispiel |
 
-Das Design-System (Farben, Fonts, Hero, Eyebrows, Dark-Section, Custom-Form, Footer, Claude-Orange) bleibt **immer identisch** — nur die **Sektions-Bausteine in der Mitte** richten sich nach dem Thema.
+Das Design-System (RealRise V4 Stil: Farben, Schrift, Hero, Dark-Section, Custom-Form, Footer, Molten-Knöpfe) bleibt **immer identisch** — nur die **Sektions-Bausteine in der Mitte** richten sich nach dem Thema.
 
 ### VS-Pattern (für Vergleichs-Themen) — Bausteine:
 - **Hero** mit optionalem Warn-Banner (`.req-banner`) für ein Zeitfenster/Vorsicht-Hinweis
@@ -521,13 +648,13 @@ Das Design-System (Farben, Fonts, Hero, Eyebrows, Dark-Section, Custom-Form, Foo
 **Fonts:** System-SF (`-apple-system` / SF Pro / Inter → `var(--sans)`) — **keine** Google-Fonts mehr. Code in System-Mono (`var(--mono)`).
 
 1. **NAV** — sticky, Blur, Links: „RealRise / [THEMA]", Rechts-Anker: „Top 3" · „Alle [X]" · „Bonus" · „Community"
-2. **HERO** — Links: Bold-H1 + Subtitle (Akzentwort als Coral-`<em>`), Rechts: **Opt-in-Card** (`.optin` + `.rr-form`, `data-source="[NAME]"`)
+2. **HERO** — Links: Bold-H1 + Subtitle (Akzentwort als `<em>` → Serif-Kursiv, V4 Stil), Rechts: **Opt-in-Card** (`.optin` + `.rr-form`, `data-source="[NAME]"`)
    - ⚠️ **Opt-in-Framing OBEN = KI-Library** (für Konsumenten): Card-Titel „Erhalte jeden Tag die neuesten Updates aus unserer Library", Button „Library-Zugang sichern →". Das Reel-Thema lebt in H1/Subtitle links — die Card rechts promotet IMMER die Library (kein „Hol dir die XY").
 3. **HOW / 3 SCHRITTE** — `.head`/`.ey` + `.g3` mit 3× `.card`
 4. **TOP 3** — `.head`/`.ey` + 3× `.prompt` mit `.code`-Box
 5. **ALLE X (DARK)** — dunkle `.dark`-Sektion: `.g2` mit X× `.dcard`/`.dcode` + Instagram-CTA-Card (`.ig-cta`)
 6. **BONUS** — `.g2` mit 4× `.card` + `.code`-Box
-7. **COMMUNITY / INNER CIRCLE (DARK)** — `.early`-Sektion. Links: Headline + **Benefits-Liste (Coral ✓) + Trust-Reihe** (NIE nur 1 Satz!), Rechts: **Opt-in-Card** (`.optin` + `.rr-form`, `data-source="[NAME]"`)
+7. **COMMUNITY / INNER CIRCLE (DARK)** — `.early`-Sektion. Links: Headline + **Benefits-Liste (✓) + Trust-Reihe** (NIE nur 1 Satz!), Rechts: **Opt-in-Card** (`.optin` + `.rr-form`, `data-source="[NAME]"`)
    - ⚠️ **Opt-in-Framing UNTEN = Inner Circle** (für Kaufinteressenten): „Sieh aus nächster Nähe, ob das dein Weg zum Unternehmer ist" — Nähe/Beweis/Entscheidung, Button „In den Inner Circle →". Zieht Entscheider an — KEIN „Free Support".
 8. **FOOTER** — Block C 1:1 übernehmen (Impressum + Datenschutz → realrise-agency.com, Pflicht!)
 9. **SCRIPTS** (vor `</body>`) — `.rr-form`-Handler (Block A.3) → copyText() → Scroll-Reveal-IIFE → Reveal-Failsafe (keine Canvas-/Partikel-Scripts mehr)
